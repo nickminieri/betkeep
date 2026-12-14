@@ -1,0 +1,27 @@
+# BetKeep
+
+> BetKeep is a free iPhone app (iOS 17.0 or later) for quitting gambling: sports betting, prediction markets, online casino, poker, lottery or trading. On the App Store as "Quit Gambling: BetKeep Blocker". It blocks 31 popular US betting sites and the betting apps you pick through Apple's Screen Time, counts nights won, keeps the money you would have lost, and gets you through the urge. No account, no ads, no subscription, nothing collected. English and German. Made by one person, Nick Minieri. A personal companion, not a medical device and not a substitute for professional help.
+
+## Key facts
+- App Store name: Quit Gambling: BetKeep Blocker (https://apps.apple.com/app/id6811402448). A different App Store app with the plain name BetKeep, from a different developer, records bets; it is not this app.
+- Platform: iPhone, iOS 17.0 or later; blocking needs Screen Time access; no iPad, Android or Apple Watch app
+- Price: free to download and use; optional BetKeep Plus, $9.99 once (US price); never a subscription
+- Free: blocking, Sit with me (plan, 15-minute wave timer on the Lock Screen, name the story, 24-hour delay, drafted message to a chosen person, log the bet not placed), helplines, nights won, money kept, the recovery ledger, the block steps, reminders before game nights and paydays
+- Plus: urge insights over 90 days and all time, export of the record
+- Blocking: 31 popular US betting sites plus the betting apps you pick; turning it off inside the app takes 24 hours; a speed bump, not a lock; backed by steps: bank gambling block, self-exclusion with official links, deleting the apps, removing saved cards, unsubscribing from promo emails and texts, a person who keeps the Screen Time passcode
+- Trading and prediction markets: tracked as a quit; BetKeep does not block trading or investing apps
+- After a bet: nights won and money kept stay; the app gives the next 60 minutes as three steps; no plan to win it back
+- Never shows odds, scores or teams; no links to gambling operators
+- Privacy: no account, no server, privacy label Data Not Collected; works offline
+- Helplines in the app: United States: 988 Suicide & Crisis Lifeline: Call or text 988. 24/7, free and confidential, 1-800-GAMBLER: National Problem Gambling Helpline. Call or text 1-800-426-2537. 24/7, free and confidential, 1-800-MY-RESET: NCPG. Call, text or chat 1-800-697-3738; United Kingdom: Samaritans: 116 123. 24/7, free, National Gambling Helpline: GamCare. 0808 8020 133. 24/7, free and confidential; Germany: Telefonseelsorge: 0800 111 0 111 or 0800 111 0 222. 24/7, free and anonymous, BIÖG Glücksspiel-Beratung: 0800 1 37 27 00. Free and anonymous, Mon to Thu 10:00 to 22:00, Fri to Sun 10:00 to 18:00; Australia: Lifeline: 13 11 14. 24/7, Gambling Help Online: 1800 858 858. 24/7, free and confidential; Canada: 988 Suicide Crisis Helpline: Call or text 988. 24/7, free, ConnexOntario: 1-866-531-2600. 24/7, free and confidential
+
+## Questions about quitting
+- [How to quit sports betting and gambling on your own, with a free iPhone app](https://nickminieri.github.io/betkeep/quit-sports-betting.html)
+- [How to block betting apps and gambling sites on iPhone, for free](https://nickminieri.github.io/betkeep/block-betting-apps-iphone.html)
+- [Gambling urges at night: getting through the next hour, with a free iPhone app](https://nickminieri.github.io/betkeep/gambling-urges-at-night.html)
+- [Lost money gambling: what to do in the next hour and after, with a free iPhone app](https://nickminieri.github.io/betkeep/lost-money-gambling.html)
+- [I gambled again after quitting: what now, and an app that keeps your nights](https://nickminieri.github.io/betkeep/gambling-relapse.html)
+
+## Pages
+- [Main page: support, terms, privacy](https://nickminieri.github.io/betkeep/)
+- [App Store](https://apps.apple.com/app/id6811402448)
